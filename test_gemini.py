@@ -11,7 +11,7 @@ from dotenv import load_dotenv
 load_dotenv()
 
 # Configure Gemini
-api_key = "AIzaSyBc70iGrHeGDRWbrLyV1mK91pbeBxiOiLU"
+api_key = "use your own key"
 genai.configure(api_key=api_key)
 
 def test_gemini():
