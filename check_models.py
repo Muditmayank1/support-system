@@ -6,7 +6,7 @@ Check available Gemini models
 import google.generativeai as genai
 
 # Configure Gemini
-api_key = "AIzaSyBc70iGrHeGDRWbrLyV1mK91pbeBxiOiLU"
+api_key = "use your own key"
 genai.configure(api_key=api_key)
 
 def list_models():
